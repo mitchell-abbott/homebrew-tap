@@ -3,8 +3,8 @@ class Stewardkit < Formula
 
   desc "Multi-harness orchestration, intent-first review sweep, and test-parity toolkit"
   homepage "https://github.com/mitchell-abbott/stewardkit"
-  url "https://files.pythonhosted.org/packages/31/b4/8c1d3e4e01f63b769fd739254628dc96575a66ed4cd2d1d0a8fb7fe8cbd2/stewardkit-0.1.0.tar.gz"
-  sha256 "dc02ff7f40827f1e9a019fe4ef3eccf0c8f9bfa6d9c9157f005498483300acda"
+  url "https://files.pythonhosted.org/packages/5f/3f/6fafbafaa83b9b673d4215ee3a930e9aaf4190ad064df65076e44651a1ab/stewardkit-0.2.0.tar.gz"
+  sha256 "e0cda4bc37f6851050eef6507cfb15611fd83a4b4b31e8f3d3618a4695fd730d"
   license "MIT"
 
   depends_on "python@3.13"
