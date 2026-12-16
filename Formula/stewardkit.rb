@@ -1,28 +1,28 @@
 class Stewardkit < Formula
   desc "Multi-harness specialist orchestration, quality bar, and review sweeps"
   homepage "https://github.com/mitchell-abbott/stewardkit"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.0.0/stewardkit_1.0.0_darwin_arm64.tar.gz"
-      sha256 "fc865a6fdfa0e24bb8ac5146fc54921575187cb9b1b7ebe21ef1ff3dd37ceb52"
+      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.1.0/stewardkit_1.1.0_darwin_arm64.tar.gz"
+      sha256 "743610af2925f54a161f0e0ceb2d9af6e453ecbc19c078719dc33af9cb58274c"
     end
     on_intel do
-      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.0.0/stewardkit_1.0.0_darwin_amd64.tar.gz"
-      sha256 "db3b429755b12db8d0f81a3cedfe1f8cd948373ed7170f3ed091bd1b41ef2ee2"
+      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.1.0/stewardkit_1.1.0_darwin_amd64.tar.gz"
+      sha256 "bfd3158b1613d35104832c44d2405eae42c86fa19adebdbddc0a09e29070cf0f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.0.0/stewardkit_1.0.0_linux_arm64.tar.gz"
-      sha256 "0ca64bedfe33a0bfc75aeaaafcedfb2ddc5c37ff8493fcd1227fcd326954da7f"
+      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.1.0/stewardkit_1.1.0_linux_arm64.tar.gz"
+      sha256 "4136b132753a061cde644d79623e61079ea1fb9f97974f769d17f9f88e12219e"
     end
     on_intel do
-      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.0.0/stewardkit_1.0.0_linux_amd64.tar.gz"
-      sha256 "60bf2b55f460cc725d12c31cba3886729a2265f35da30ff7962501af43efafbb"
+      url "https://github.com/mitchell-abbott/stewardkit/releases/download/v1.1.0/stewardkit_1.1.0_linux_amd64.tar.gz"
+      sha256 "1468479124079b8b4d2a9ed72e7790b7792b153c36d83b55fa6af74afa96005f"
     end
   end
 
