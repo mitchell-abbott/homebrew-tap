@@ -1,28 +1,28 @@
 class Maldrek < Formula
   desc "Multi-harness specialist orchestration, quality bar, and review sweeps"
   homepage "https://github.com/mitchell-abbott/maldrek"
-  version "3.0.1"
+  version "3.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.1/maldrek_3.0.1_darwin_arm64.tar.gz"
-      sha256 "c6aa1bfad36db98569db477f7a204555db2552b151d6b050398e168711fa8c46"
+      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.2/maldrek_3.0.2_darwin_arm64.tar.gz"
+      sha256 "54d299e9b5335d63865eb9e5db11a455d21d7aed6564fcf5d238a8007653837c"
     end
     on_intel do
-      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.1/maldrek_3.0.1_darwin_amd64.tar.gz"
-      sha256 "538d118dc3c91a4e840dca5cebff3e91a9652d044d2c6eca508a95f0c65b7927"
+      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.2/maldrek_3.0.2_darwin_amd64.tar.gz"
+      sha256 "765f5154d2fa31ddde24f68ebf93ce2383d7d1257e695189507bd70d8cf39f87"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.1/maldrek_3.0.1_linux_arm64.tar.gz"
-      sha256 "e1adff98207fe61ed96533b305cd7d922b60ca46d699c4c778dbb577210dd83b"
+      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.2/maldrek_3.0.2_linux_arm64.tar.gz"
+      sha256 "a4f158ee6be6832f3d9263841fbbed3b0d0ef920bb7500d24a2b30906fd73737"
     end
     on_intel do
-      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.1/maldrek_3.0.1_linux_amd64.tar.gz"
-      sha256 "b6196b5ee99f1603509d226e398f393fe3805097b1462a1158667042b11c4f55"
+      url "https://github.com/mitchell-abbott/maldrek/releases/download/v3.0.2/maldrek_3.0.2_linux_amd64.tar.gz"
+      sha256 "5b6d58af63e83548bf1f8077065241e0da8c93c0b739188e4b413e90dd10f83c"
     end
   end
 
